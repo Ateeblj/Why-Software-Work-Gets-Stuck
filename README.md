@@ -15,6 +15,16 @@ This project analyzes a large Jira issue-tracking dataset (**727,282 tickets fro
 
 The analysis is done in Python (pandas, matplotlib) in a Jupyter notebook, with a gradient boosting model (scikit-learn) to test how much of the slowness can be explained by ticket signals. The findings are presented in a 27-slide deck that pairs each problem with a proposed fix.
 
+## Dataset
+
+The analysis uses the **Itemlet dataset**, a public, feature-engineered collection of Jira issues from 204 open-source projects across 19 domains (727,282 tickets, 108 variables per ticket), published by researchers at Wrocław University of Science and Technology.
+
+- **Download:** [https://zenodo.org/records/19411554](https://zenodo.org/records/19411554) (`itemlet_dataset.csv`)
+- **License:** CC BY 4.0
+- **Citation:** *Itemlet Dataset: A Multi-project, Multi-domain, and Feature-engineered Dataset for Empirical Software Engineering*, Zenodo, 2026, v1.0.0.
+
+The file is about 438 MB, so it is not stored in this repository.
+
 ## Business Questions
 
 1. **Why does some work take so long, and why is it so unpredictable?**
@@ -86,7 +96,7 @@ Portfolio_Project_2/
 
 ## How to Run
 
-1. Clone the repository and place `itemlet_dataset.csv` in the `Code/` folder next to the notebook. The file is about 438 MB, so it is not stored in this repository.
+1. Clone the repository, download `itemlet_dataset.csv` from [Zenodo](https://zenodo.org/records/19411554) and place it in the `Code/` folder next to the notebook.
 2. Install the libraries:
 
 ```bash
